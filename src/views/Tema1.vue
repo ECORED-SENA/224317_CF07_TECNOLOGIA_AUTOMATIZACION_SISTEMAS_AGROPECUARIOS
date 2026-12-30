@@ -127,7 +127,7 @@
         .col-xl.mb-4.mb-lg-0
           p Los #[b métodos de siembra] describen cómo se distribuyen las semillas: 3[b al voleo] (esparcidas sobre la superficie, como en algunos pastos), #[b a chorrillo] o en surco continuo (arroz, trigo) y #[b por golpe o sitio] (varias semillas en un hueco, como el maíz tradicional). La siembra puede hacerse manualmente o con sembradoras mecánicas y neumáticas, algunas de ellas de dosis variable.
           .box___style_1(data-aos="fade-right")
-            p.mb-0 Los #[b sistemas de plantación] definen la disposición geométrica de las plantas en el lote. En cuadro las plantas forman cuadrados; en rectángulo la distancia entre surcos es mayor que entre plantas; en tresbolillo o triángulo equilátero cada planta queda en el vértice de un triángulo, lo que aprovecha mejor el terreno; y en curvas a nivel los surcos siguen el contorno de la pendiente para reducir la erosión, práctica común en la zona cafetera.
+            p.mb-0 Los #[b sistemas de plantación] definen la disposición geométrica de las plantas en el lote. En cuadro, las plantas forman cuadrados; en rectángulo, la distancia entre surcos es mayor que entre plantas; en tresbolillo o triángulo equilátero, cada planta queda en el vértice de un triángulo, lo que aprovecha mejor el terreno; y en curvas a nivel los surcos siguen el contorno de la pendiente para reducir la erosión, práctica común en la zona cafetera.
         .col-xl-auto.col-md-9(data-aos="fade-left")
           figure
             img(src='@/assets/curso/temas/t1/img12.png', alt='' style="max-width: 500px").m-auto
@@ -297,7 +297,7 @@
           h3 Estándar de sanidad vegetal
       .row.justify-content-center.align-items-center.mb-5
         .col-xl.mb-4.mb-lg-0
-          p La #[b sanidad vegetal] es el estado de las plantas libre de plagas y enfermedades en niveles que afecten la producción o el comercio. El estándar de sanidad define los niveles aceptables de afectación y los umbrales a partir de los cuales es necesario actuar. En Colombia el ICA es la autoridad de sanidad vegetal, que vigila plagas de control oficial, registra predios productores para exportación y exige buenas prácticas (Instituto Colombiano Agropecuario [ICA], 2020). Dos medidas básicas son la #[b incidencia], porcentaje de plantas o unidades afectadas, y la #[b severidad], porcentaje de tejido dañado en cada unidad afectada.
+          p La #[b sanidad vegetal] es el estado de las plantas libre de plagas y enfermedades en niveles que afecten la producción o el comercio. El estándar de sanidad define los niveles aceptables de afectación y los umbrales a partir de los cuales es necesario actuar. En Colombia, el ICA es la autoridad de sanidad vegetal, que vigila plagas de control oficial, registra predios productores para exportación y exige buenas prácticas (Instituto Colombiano Agropecuario [ICA], 2020). Dos medidas básicas son la #[b incidencia], porcentaje de plantas o unidades afectadas, y la #[b severidad], porcentaje de tejido dañado en cada unidad afectada.
           .box___style_1.color___1(data-aos="fade-right")
             h5 Ejemplo resuelto
             p.mb-0 En un lote de tomate se revisan 50 plantas y 8 presentan síntomas de tizón. Incidencia = 8 / 50 × 100 = 16 %. En esas 8 plantas, el promedio de área foliar afectada es 12 %, que es la severidad. Si el umbral de acción definido por el técnico es 10 % de incidencia, el lote requiere intervención y un nuevo monitoreo en pocos días.

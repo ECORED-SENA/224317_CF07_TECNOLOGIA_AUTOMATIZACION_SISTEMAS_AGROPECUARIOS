@@ -31,7 +31,7 @@
           figure
             img(src='@/assets/curso/temas/t2/img3.svg', alt='' style="width: 85px").m-auto
         .col-xl
-          p.mb-0 La #[b producción pecuaria] es el conjunto de actividades de cría, levante, engorde, reproducción y aprovechamiento de animales domésticos con fines productivos. En Colombia sus principales #[b subsectores] son el bovino (carne, leche y doble propósito), el avícola (pollo de engorde y huevo), el porcícola, el piscícola (tilapia, trucha, cachama), el apícola, el ovino-caprino y el equino.
+          p.mb-0 La #[b producción pecuaria] es el conjunto de actividades de cría, levante, engorde, reproducción y aprovechamiento de animales domésticos con fines productivos. En Colombia, sus principales #[b subsectores] son el bovino (carne, leche y doble propósito), el avícola (pollo de engorde y huevo), el porcícola, el piscícola (tilapia, trucha, cachama), el apícola, el ovino-caprino y el equino.
       p.mb-5 Los principales subsectores pecuarios, sus productos y los sistemas automatizados más frecuentes se presentan enseguida.
       .bg___slider.mb-5
         .px-5
@@ -229,7 +229,7 @@
         .bloque-texto-g__img(
           :style="{ backgroundImage: `url(${require_src('@/assets/curso/temas/t2/img15.png')})` }")
         .bloque-texto-g__texto.p-4
-          p La #[b agroindustria] es la actividad económica que transforma materias primas de origen agropecuario en productos con mayor valor agregado, más duraderos o más fáciles de consumir. Se caracteriza por depender de la calidad y estacionalidad de la materia prima, por estar sujeta a exigentes requisitos sanitarios y por articular a productores rurales con mercados urbanos y de exportación. En Colombia las plantas de alimentos deben cumplir los requisitos sanitarios y de buenas prácticas de manufactura establecidos por el Ministerio de Salud y vigilados por el Invima (Ministerio de Salud y Protección Social, 2013).
+          p La #[b agroindustria] es la actividad económica que transforma materias primas de origen agropecuario en productos con mayor valor agregado, más duraderos o más fáciles de consumir. Se caracteriza por depender de la calidad y estacionalidad de la materia prima, por estar sujeta a exigentes requisitos sanitarios y por articular a productores rurales con mercados urbanos y de exportación. En Colombia, las plantas de alimentos deben cumplir los requisitos sanitarios y de buenas prácticas de manufactura establecidos por el Ministerio de Salud y vigilados por el Invima (Ministerio de Salud y Protección Social, 2013).
       .titles___box_tercer_nivel.mb-5(data-aos="fade-right")
         .col-lg-auto
           figure

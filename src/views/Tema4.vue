@@ -233,7 +233,7 @@
           figure
             img(src='@/assets/curso/temas/t1/img20.svg', alt='' style="width: 85px").m-auto
         .col-xl
-          p.mb-0 El #[b manual de operación] explica cómo instalar, configurar, usar, mantener y solucionar problemas del equipo; la #[b ficha técnica] resume sus especificaciones, como el rango, exactitud, resolución, tiempo de respuesta, señal de salida, alimentación, grado de protección contra agua y polvo (IP) y condiciones de operación. Antes de seleccionar un instrumento se compara su ficha técnica con las necesidades del monitoreo; por ejemplo, un sensor con exactitud de ±5 % no sirve si la decisión requiere detectar cambios de 2 %.
+          p.mb-0 El #[b manual de operación] explica cómo instalar, configurar, usar, mantener y solucionar problemas del equipo; la #[b ficha técnica] resume sus especificaciones, como el rango, exactitud, resolución, tiempo de respuesta, señal de salida, alimentación, grado de protección contra agua y polvo (IP) y condiciones de operación. Antes de seleccionar un instrumento, se compara su ficha técnica con las necesidades del monitoreo; por ejemplo, un sensor con exactitud de ±5 % no sirve si la decisión requiere detectar cambios de 2 %.
       .row.justify-content-center.mb-5
         .col-xl-8
           .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")

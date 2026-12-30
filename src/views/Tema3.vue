@@ -35,7 +35,7 @@
             img(src="@/assets/curso/temas/t1/img3.svg" style="max-width: 60px").m-auto
         .col
           h3 Puntos de control y factores intrínsecos del proceso
-      p.mb-5 Un #[b punto de control] es un lugar o etapa del proceso en el que se mide una variable para verificar que se cumple un parámetro y actuar si no se cumple. Se eligen según los #[b factores intrínsecos] del proceso productivo, que son las condiciones propias de cada unidad, como el tipo de suelo, pendiente, microclima, variedad sembrada, fuente de agua, edad de los animales o capacidad de los equipos. Por ejemplo, en un sistema de riego los puntos de control típicos son la salida de la bomba (presión y caudal), el cabezal de filtrado (presión diferencial), el inyector de fertilizantes (conductividad y pH) y el final de cada lateral (presión mínima).
+      p.mb-5 Un #[b punto de control] es un lugar o etapa del proceso en el que se mide una variable para verificar que se cumple un parámetro y actuar si no se cumple. Se eligen según los #[b factores intrínsecos] del proceso productivo, que son las condiciones propias de cada unidad, como el tipo de suelo, pendiente, microclima, variedad sembrada, fuente de agua, edad de los animales o capacidad de los equipos. Por ejemplo, en un sistema de riego, los puntos de control típicos son la salida de la bomba (presión y caudal), el cabezal de filtrado (presión diferencial), el inyector de fertilizantes (conductividad y pH) y el final de cada lateral (presión mínima).
       .row.justify-content-center.mb-5
         .col-xl-8
           .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
